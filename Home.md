@@ -10,7 +10,7 @@ Esta direccion debe ser valida. Ejemplo de ruta valida "D:\EntradaDeDatos.txt"
 
 en todo caso dentro del archivo EntradaDeDatos.txt debera estar todos los datos necesarios, de acuerdo a la especificacion del PDF.
 Ademas las Pruebas Unitarias se podran ver los siguientes ejemplos con sus resultados
-ejemplo de Entrada
+<br/><b>ejemplo de Entrada</b>
 <br/>5 5<br/>
 1 2 N<br/>
 LMLMLMLMM<br/>
