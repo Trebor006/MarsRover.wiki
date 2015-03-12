@@ -1,4 +1,6 @@
 Mars Rover El codigo de este proyecto fue desarrollado en Java con NetBeans.
+puedes explorar la misma solucion en otro lenguaje diferente (python)
+<b>https://github.com/Trebor006/MarsRoverPython<b/>
 
 Se puede Descargar todo el peoyecto o para ejectuarlo en otro IDE lo unico necesario es todo el contenido de la carpeta Source.
 
