@@ -17,3 +17,8 @@ LMLMLMLMM<br/>
 3 3 E<br/>
 MMRMMRMRRM
 
+<br/>
+<b>Expected Output:</b>
+<br/>1 3 N
+<br/>5 1 E
+<br/>==========
