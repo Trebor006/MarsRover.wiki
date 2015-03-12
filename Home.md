@@ -11,8 +11,8 @@ Esta direccion debe ser valida. Ejemplo de ruta valida "D:\EntradaDeDatos.txt"
 en todo caso dentro del archivo EntradaDeDatos.txt debera estar todos los datos necesarios, de acuerdo a la especificacion del PDF.
 
 ejemplo de Entrada
-5 5
-1 2 N
-LMLMLMLMM
-3 3 E
+<br/>5 5<br/>
+1 2 N<br/>
+LMLMLMLMM<br/>
+3 3 E<br/>
 MMRMMRMRRM
